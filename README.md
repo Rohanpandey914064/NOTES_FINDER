@@ -1,2 +1,2 @@
 NOTES-FINDE
-good for all to add there notes
+I build a platform where anyone add their academics notes.
